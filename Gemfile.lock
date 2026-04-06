@@ -67,7 +67,7 @@ GEM
     rb-fsevent (0.9.4)
     rb-inotify (0.9.5)
       ffi (>= 0.5.0)
-    rdiscount (2.0.7.2)
+    rdiscount (2.2.7.4)
     redcarpet (3.1.2)
     rspec (2.13.0)
       rspec-core (~> 2.13.0)
